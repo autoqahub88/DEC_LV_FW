@@ -5,4 +5,4 @@ pandas
 openpyxl
 pytest-xdist
 python-dotenv
-pytest-allure
+allure-pytest
