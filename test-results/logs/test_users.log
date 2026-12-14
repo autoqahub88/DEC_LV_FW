@@ -1,0 +1,15 @@
+2026-12-13 16:33:07 - test_users - INFO - Staring Script - test_create_user_with_mandatory_fields
+2026-12-13 16:33:17 - test_users - INFO - User is created successfully - SBI_1_2026_12_13_16_33_11
+2026-12-13 16:33:17 - test_users - INFO - Finished Script - test_create_user_with_mandatory_fields-SUCCESS
+2026-12-13 16:33:20 - test_users - INFO - Staring Script - test_verify_error_msg_without_data
+2026-12-13 16:33:28 - test_users - INFO - User is not created for not providing anything - nan
+2026-12-13 16:33:28 - test_users - INFO - Finished Script - test_verify_error_msg_without_data-SUCCESS
+2026-12-13 16:33:32 - test_users - INFO - Staring Script - test_verify_error_msg_without_data_1
+2026-12-13 16:33:40 - test_users - INFO - User is not created for not providing anything - nan
+2026-12-13 16:33:40 - test_users - INFO - Finished Script - test_verify_error_msg_without_data_1-SUCCESS
+2026-12-13 16:33:43 - test_users - INFO - Staring Script - test_verify_error_msg_without_data_2
+2026-12-13 16:33:51 - test_users - INFO - User is not created for not providing anything - nan
+2026-12-13 16:33:51 - test_users - INFO - Finished Script - test_verify_error_msg_without_data_2-SUCCESS
+2026-12-13 16:33:54 - test_users - INFO - Staring Script - test_verify_error_msg_without_data_3
+2026-12-13 16:34:02 - test_users - INFO - User is not created for not providing anything - nan
+2026-12-13 16:34:02 - test_users - INFO - Finished Script - test_verify_error_msg_without_data_3-SUCCESS

@@ -1,0 +1,120 @@
+2026-12-13 16:33:08 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:08 - element_interaction - INFO - Function-enter_text-Entered text admin into textbox: 'input[name='username']'
+2026-12-13 16:33:08 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:08 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:08 - element_interaction - INFO - Function-enter_text-Entered text manager into textbox: 'input[name='pwd']'
+2026-12-13 16:33:08 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:08 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:08 - element_interaction - INFO - Function-click-successfully clicked on : 'input[value*='Login now']'
+2026-12-13 16:33:08 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:14 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:14 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:14 - element_interaction - INFO - Function-click-successfully clicked on : '//*[text()='Users']'
+2026-12-13 16:33:14 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:14 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:14 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:14 - element_interaction - INFO - Function-click-successfully clicked on : '[value='Add New User']'
+2026-12-13 16:33:14 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Function-is_visible- element [name='username'] is visible on page 
+2026-12-13 16:33:16 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Function-enter_text-Entered text SBI_1_2026_12_13_16_33_11 into textbox: '[name='username']'
+2026-12-13 16:33:16 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Function-enter_text-Entered text SBI_1 into textbox: '[name='passwordText']'
+2026-12-13 16:33:16 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Function-enter_text-Entered text SBI_1 into textbox: '[name='passwordTextRetype']'
+2026-12-13 16:33:16 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Function-enter_text-Entered text SBI_1_2026_12_13_16_33_11 into textbox: '[name='firstName']'
+2026-12-13 16:33:16 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Function-enter_text-Entered text SBI_1_2026_12_13_16_33_11 into textbox: '[name='lastName']'
+2026-12-13 16:33:16 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:16 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:17 - element_interaction - INFO - Function-click-successfully clicked on : '[value*='Create User']'
+2026-12-13 16:33:17 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:20 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:20 - element_interaction - INFO - Function-enter_text-Entered text admin into textbox: 'input[name='username']'
+2026-12-13 16:33:20 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:20 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:20 - element_interaction - INFO - Function-enter_text-Entered text manager into textbox: 'input[name='pwd']'
+2026-12-13 16:33:20 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:20 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:20 - element_interaction - INFO - Function-click-successfully clicked on : 'input[value*='Login now']'
+2026-12-13 16:33:20 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:25 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:25 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:26 - element_interaction - INFO - Function-click-successfully clicked on : '//*[text()='Users']'
+2026-12-13 16:33:26 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:26 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:26 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:26 - element_interaction - INFO - Function-click-successfully clicked on : '[value='Add New User']'
+2026-12-13 16:33:26 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:28 - element_interaction - INFO - Function-is_visible- element [name='username'] is visible on page 
+2026-12-13 16:33:28 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:28 - element_interaction - INFO - Function-click-successfully clicked on : '[value*='Create User']'
+2026-12-13 16:33:28 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:32 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:32 - element_interaction - INFO - Function-enter_text-Entered text admin into textbox: 'input[name='username']'
+2026-12-13 16:33:32 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:32 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:32 - element_interaction - INFO - Function-enter_text-Entered text manager into textbox: 'input[name='pwd']'
+2026-12-13 16:33:32 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:32 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:32 - element_interaction - INFO - Function-click-successfully clicked on : 'input[value*='Login now']'
+2026-12-13 16:33:32 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:38 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:38 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:38 - element_interaction - INFO - Function-click-successfully clicked on : '//*[text()='Users']'
+2026-12-13 16:33:38 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:38 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:38 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:38 - element_interaction - INFO - Function-click-successfully clicked on : '[value='Add New User']'
+2026-12-13 16:33:38 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:40 - element_interaction - INFO - Function-is_visible- element [name='username'] is visible on page 
+2026-12-13 16:33:40 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:40 - element_interaction - INFO - Function-click-successfully clicked on : '[value*='Create User']'
+2026-12-13 16:33:40 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:43 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:43 - element_interaction - INFO - Function-enter_text-Entered text admin into textbox: 'input[name='username']'
+2026-12-13 16:33:43 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:43 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:43 - element_interaction - INFO - Function-enter_text-Entered text manager into textbox: 'input[name='pwd']'
+2026-12-13 16:33:43 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:43 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:43 - element_interaction - INFO - Function-click-successfully clicked on : 'input[value*='Login now']'
+2026-12-13 16:33:43 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:48 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:48 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:49 - element_interaction - INFO - Function-click-successfully clicked on : '//*[text()='Users']'
+2026-12-13 16:33:49 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:49 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:49 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:49 - element_interaction - INFO - Function-click-successfully clicked on : '[value='Add New User']'
+2026-12-13 16:33:49 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:51 - element_interaction - INFO - Function-is_visible- element [name='username'] is visible on page 
+2026-12-13 16:33:51 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:51 - element_interaction - INFO - Function-click-successfully clicked on : '[value*='Create User']'
+2026-12-13 16:33:51 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:54 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:54 - element_interaction - INFO - Function-enter_text-Entered text admin into textbox: 'input[name='username']'
+2026-12-13 16:33:54 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:54 - element_interaction - INFO - Staring-enter_text-Function
+2026-12-13 16:33:54 - element_interaction - INFO - Function-enter_text-Entered text manager into textbox: 'input[name='pwd']'
+2026-12-13 16:33:54 - element_interaction - INFO - Finished-enter_text-Function
+2026-12-13 16:33:54 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:54 - element_interaction - INFO - Function-click-successfully clicked on : 'input[value*='Login now']'
+2026-12-13 16:33:54 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:59 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:59 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:59 - element_interaction - INFO - Function-click-successfully clicked on : '//*[text()='Users']'
+2026-12-13 16:33:59 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:33:59 - element_interaction - INFO - Function-is_visible- element [value='Add New User'] is visible on page 
+2026-12-13 16:33:59 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:33:59 - element_interaction - INFO - Function-click-successfully clicked on : '[value='Add New User']'
+2026-12-13 16:33:59 - element_interaction - INFO - Finished-click-Function
+2026-12-13 16:34:01 - element_interaction - INFO - Function-is_visible- element [name='username'] is visible on page 
+2026-12-13 16:34:01 - element_interaction - INFO - Staring-click-Function
+2026-12-13 16:34:02 - element_interaction - INFO - Function-click-successfully clicked on : '[value*='Create User']'
+2026-12-13 16:34:02 - element_interaction - INFO - Finished-click-Function
