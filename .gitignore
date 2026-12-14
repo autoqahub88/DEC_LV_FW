@@ -1,5 +1,4 @@
 .venv
-.env
 .report/
 .test-results/
 __pycache__
